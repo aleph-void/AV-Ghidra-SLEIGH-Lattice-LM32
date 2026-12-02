@@ -2,7 +2,7 @@
 > releases and test suites; see [GHIDRA-RARE.md](GHIDRA-RARE.md) for the test results and
 > remaining gaps, and [CREDITS.md](CREDITS.md) for the original authors and every change.
 > Prebuilt zips for Ghidra 12.1.3, 12.1.4 and 12.2 are on this fork's
-> [Releases page](https://github.com/aleph-void/ghidra-lm32/releases). The original README
+> [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-Lattice-LM32/releases). The original README
 > follows; the sections marked *Ghidra-Rare* were added.
 
 # ghidra-lm32
@@ -23,7 +23,7 @@
 This branch targets Ghidra 12.1.4 and is built and tested on 12.1.3, 12.1.4 and 12.2.
 
 - **Release zip:** download the zip for your Ghidra version from the
-  [Releases page](https://github.com/aleph-void/ghidra-lm32/releases), then in Ghidra use
+  [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-Lattice-LM32/releases), then in Ghidra use
   *File > Install Extensions*, add the zip, and restart Ghidra.
 - **From source:** `GHIDRA_INSTALL_DIR=/path/to/ghidra_12.1.4_PUBLIC gradle buildExtension`,
   then install the zip from `dist/` the same way.

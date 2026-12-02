@@ -9,7 +9,7 @@ listed after them.
 | | |
 |---|---|
 | Source | [jevinskie/ghidra-lm32](https://github.com/jevinskie/ghidra-lm32), commit `6c7d0025af4a42fd246b9ba78ac956d3eee8d682` (2025-10-23) |
-| Ghidra-Rare fork | [aleph-void/ghidra-lm32](https://github.com/aleph-void/ghidra-lm32/tree/ghidra-rare), branch `ghidra-rare`, commit `48b47f58fc4715bb8ace9b75cf97a618a151a917` |
+| Ghidra-Rare fork | [aleph-void/AV-Ghidra-SLEIGH-Lattice-LM32](https://github.com/aleph-void/AV-Ghidra-SLEIGH-Lattice-LM32/tree/ghidra-rare), branch `ghidra-rare`, commit `48b47f58fc4715bb8ace9b75cf97a618a151a917` |
 | License | MIT (`LICENSE`, "Copyright (c) 2022 Jevin Sweval", unchanged) |
 | Original authors | Jevin Sweval ([@jevinskie](https://github.com/jevinskie)): the LM32 SLEIGH specification, cspec, opinion (2019–2022). cyrozap ([@cyrozap](https://github.com/cyrozap)): extension build support, manual index (2025) |
 
